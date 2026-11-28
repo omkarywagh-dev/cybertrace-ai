@@ -4,6 +4,14 @@
 
 CyberTrack AI is a defensive cybersecurity investigation tool that analyses system logs, identifies suspicious activity, maps potential attack techniques, and generates structured investigation reports using a locally running AI model.
 
+## 🎯 Objectives
+
+- Analyse Windows EVTX and JSON log files to find suspicious activity
+- Detect suspicious authentication patterns using a rule-based detection engine
+- Map findings to MITRE ATT&CK techniques and Cyber Kill Chain stages
+- Use a locally running AI model (Llama 3.2 via Ollama) to explain the findings
+- Generate a downloadable PDF investigation report
+
 ## 🚀 Features
 
 - **Log Processing:** Supports Windows EVTX and JSON log files.
