@@ -2,7 +2,7 @@
 # 🔍 CyberTrace AI
 ### AI-Powered Cyber Incident Investigator
 
-CyberTrace AI is a defensive cybersecurity investigation tool that analyses system logs, identifies suspicious activity, maps potential attack techniques, and generates structured investigation reports using a locally running AI model.
+CyberTrack AI is a defensive cybersecurity investigation tool that analyses system logs, identifies suspicious activity, maps potential attack techniques, and generates structured investigation reports using a locally running AI model.
 
 ## 🚀 Features
 
@@ -74,7 +74,7 @@ CyberTrace-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/omkarywagh-dev/cybertrack-ai
 cd CyberTrace-AI
 ```
 
