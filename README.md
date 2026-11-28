@@ -74,7 +74,7 @@ CyberTrace-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/omkarywagh-dev/cybertrack-ai
+git clone https://github.com/omkarywagh-dev/cybertrace-ai
 cd CyberTrace-AI
 ```
 
